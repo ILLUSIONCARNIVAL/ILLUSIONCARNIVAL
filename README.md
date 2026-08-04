@@ -1,16 +1,17 @@
-## Hi there 👋
+> [!CAUTION]
+> I'm evil I'm evil I'm evil I'm weevil
 
-<!--
-**ILLUSIONCARNIVAL/ILLUSIONCARNIVAL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Nice [Rentry](https://rentry.co/AVoiceOfNoReturn) [E2R]
 
-Here are some ideas to get you started:
+> EVIL [Strawpage](https://languageofthelost.straw.page/illusia) [less easy to read]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+    
+> [!CAUTION]
+> I'm evil I'm evil I'm evil I'm weevil
+
+<p style="text-align: center;">
+    Nice [Rentry](https://rentry.co/AVoiceOfNoReturn) [E2R]
+    EVIL [Strawpage](https://languageofthelost.straw.page/illusia)
+</p>
